@@ -1,3 +1,8 @@
+## [1.1.3] - 2026-12-11
+
+- Add a soundness notice to the crate documentation
+
+
 ## [1.1.2] - 2025-10-21
 
 - Store associated values

@@ -239,6 +239,12 @@ assert_eq!(message, "Hello! How can I assist you today?");
 ```
 
 
+## ⚠️ Soundness notice
+
+This crate currently contains or depends on code with known soundness issues. In certain scenarios, undefined behavior may be possible through safe public APIs, potentially resulting in unexpected behavior or memory safety problems.
+
+See [issue #146](https://github.com/olpa/streaming_json/issues/146) for details. Users, particularly those considering production or security sensitive applications, should review the reported issues and assess whether the associated risks are acceptable for their use case.
+
 # Colophon
 
 License: MIT

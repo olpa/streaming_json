@@ -1,3 +1,9 @@
+## [2.1.3] - 2026-12-11
+
+- Add a soundness notice to the crate documentation
+- Update `rjiter` dependency to 1.3.3 and `u8pool` to 1.1.3
+
+
 ## [2.1.2] - 2026-05-08
 
 - Update `rjiter` dependency to bug-fixed 1.3.2
