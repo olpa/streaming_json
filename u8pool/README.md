@@ -143,6 +143,13 @@ All operations that can fail return `Result<T, U8PoolError>` with these error ty
 - `ValueTooLarge` - Slice position or length exceeds `u16::MAX`
 
 
+## ⚠️ Soundness notice
+
+This crate currently contains code with known soundness issues. In certain scenarios, undefined behavior may be possible through safe public APIs, potentially resulting in unexpected behavior or memory safety problems.
+
+See [issue #146](https://github.com/olpa/streaming_json/issues/146) for details. Users, particularly those considering production or security sensitive applications, should review the reported issues and assess whether the associated risks are acceptable for their use case.
+
+
 ## Colophon
 
 License: MIT
