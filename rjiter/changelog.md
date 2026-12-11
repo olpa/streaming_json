@@ -1,3 +1,8 @@
+## [1.3.3] - 2026-12-11
+
+- Add a soundness notice to the crate documentation
+
+
 ## [1.3.2] - 2026-05-06
 
 - Fix `loop_until_success` failing on incomplete object start if the buffer was not updated
